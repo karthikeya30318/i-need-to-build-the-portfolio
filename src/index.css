@@ -93,6 +93,17 @@ h1,h2 { margin:0; font-family:var(--font-display); font-weight:400; letter-spaci
 .hero-content { align-items:center; text-align:center; }
 .hero-copy { margin-inline:auto; }
 
+/* Keep the personal portrait visible in the About section without dominating the page. */
+.intro-lead-layout { display:grid; grid-template-columns:clamp(100px,12vw,145px) minmax(0,1fr); align-items:center; gap:clamp(20px,3vw,38px); }
+.about-portrait { display:block; width:100%; aspect-ratio:.83; object-fit:cover; object-position:center 40%; border:1px solid rgba(255,255,255,.28); border-radius:48% 48% 7px 7px; background:rgba(255,255,255,.08); box-shadow:0 16px 38px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.35); }
+.intro-lead-copy { min-width:0; }
+@media(max-width:600px) {
+  .intro-lead-layout { grid-template-columns:min(24vw,96px) minmax(0,1fr); gap:18px; }
+  .intro-lead-copy .muted-eyebrow { margin-bottom:14px; font-size:8px; }
+  .intro-lead-copy h2 { font-size:clamp(38px,12vw,52px); }
+  .intro-lead-copy .role-label { font-size:8px; line-height:1.6; }
+}
+
 /* Polished motion and consistent card alignment */
 .animate-on-view { will-change:opacity,transform; }
 @media (prefers-reduced-motion:no-preference) {
