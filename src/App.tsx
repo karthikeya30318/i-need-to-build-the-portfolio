@@ -59,7 +59,7 @@ function PortfolioHome() {
 
   return <div className="site-shell">
     <header className="site-nav">
-      <a className="brand" href="#home" aria-label="Karthikeya Banala home">Karthikeya Banala<sup>®</sup></a>
+      <a className="brand" href="#home" aria-label="Karthikeya Banala home"><img className="brand-icon" src="/study-icon.png" alt="" />Karthikeya Banala<sup>®</sup></a>
       <nav className="desktop-nav" aria-label="Main navigation">{nav.map((item, i) => <a className={i === 0 ? 'active' : ''} href={item.href} key={item.label}>{item.label}</a>)}</nav>
       <div className="nav-actions"><Button variant="glass" className="nav-cta" asChild><a href="#contact">Begin Journey <ArrowUpRight size={14} /></a></Button>
         <Button variant="glass" size="icon" className="theme-toggle" aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`} onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>{theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}</Button>
@@ -99,7 +99,7 @@ function PortfolioHome() {
       <section className="contact-section section-wrap animate-on-view" id="contact"><div className="section-kicker"><span>06 / THE NEXT CHAPTER</span><span className="kicker-rule"/></div><div className="contact-content"><p className="eyebrow muted-eyebrow">HAVE SOMETHING IN MIND?</p><h2>Let's make<br/><em>something matter.</em></h2><p className="muted-copy">I'm open to software engineering opportunities, thoughtful collaborations, and good conversations. Fill in the form to open a ready-to-send draft in your email app.</p><a className="contact-email" href="mailto:karthikeyabanala9@gmail.com">karthikeyabanala9@gmail.com <ArrowUpRight size={14}/></a></div><form className="contact-form" onSubmit={sendMessage}><label>Your name<input name="name" autoComplete="name" required placeholder="How should I address you?"/></label><label>Your email<input name="email" type="email" autoComplete="email" required placeholder="you@example.com"/></label><label className="message-field">Message<textarea name="message" required rows={5} placeholder="What would you like to discuss?"/></label><Button variant="glass" size="lg" type="submit">Open email draft <Send size={15}/></Button></form><div className="contact-links"><a href="https://github.com/karthikeya30318" target="_blank" rel="noreferrer"><Github size={15}/> github.com/karthikeya30318 <ArrowUpRight size={13}/></a><a href="https://www.linkedin.com/in/karthikeyabanala/" target="_blank" rel="noreferrer"><ArrowUpRight size={15}/> linkedin.com/in/karthikeyabanala <ArrowUpRight size={13}/></a></div></section>
     </main>
 
-    <footer className="footer section-wrap"><a className="brand" href="#home">Karthikeya Banala<sup>®</sup></a><span>KARTHIKEYA BANALA · SOFTWARE ENGINEER</span><a href="#home">BACK TO TOP ↑</a></footer>
+    <footer className="footer section-wrap"><a className="brand" href="#home"><img className="brand-icon" src="/study-icon.png" alt="" />Karthikeya Banala<sup>®</sup></a><span>KARTHIKEYA BANALA · SOFTWARE ENGINEER</span><a href="#home">BACK TO TOP ↑</a></footer>
 
   </div>
 }
