@@ -24,7 +24,7 @@ const certificates = [
 ]
 
 function App() {
-  if (window.location.pathname === '/photography') return <PhotographyPage />
+  if (window.location.pathname.replace(/\/+$/, '') === '/photography') return <PhotographyPage />
   return <PortfolioHome />
 }
 
