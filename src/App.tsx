@@ -78,10 +78,6 @@ function PortfolioHome() {
             <p className="hero-copy animate-fade-rise-delay">Software engineer interested in backend systems, full-stack products, and applied AI. I enjoy turning practical ideas into useful software and learning by building.</p>
             <Button variant="glass" size="lg" className="hero-button animate-fade-rise-delay-2" asChild><a href="#projects">Begin Journey <ArrowDown size={16}/></a></Button>
           </div>
-          <figure className="hero-portrait animate-fade-rise-delay-2">
-            <img src="/profile-glass.png" alt="Portrait of Karthikeya Banala with a frosted glass background" fetchPriority="high" />
-            <figcaption><span>SOFTWARE ENGINEER</span><span>01 — 2026</span></figcaption>
-          </figure>
         </div>
         <div className="hero-bottom"><span>BUILDING THROUGH CURIOSITY</span><a href="#about">SCROLL TO DISCOVER <ArrowDownRight size={14}/></a><span>JAVA · PYTHON · REACT</span></div>
       </section>
